@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-11-28T10:17:37.844Z",
+  "updatedAt": "2026-11-29T17:44:47.168Z",
   "breaks": [
+    {
+      "title": "Abderrahmane Sissako on Immersive Film ‘Artou’ and Investing in the Next Generation of African Filmmakers",
+      "source": "Variety",
+      "category": "entertainment",
+      "link": "https://variety.com/2026/film/global/abderrahmane-sissako-artou-african-cinema-sica-1236960391/",
+      "pubDate": "Sun, 29 Nov 2026 17:29:42 +0000",
+      "importance": 4,
+      "why": "Mauritanian filmmaker Sissako on African film investment and next generation",
+      "detectedAt": "2026-11-29T17:44:47.168Z"
+    },
     {
       "title": "Sentuo Group boss hands Black Challenge $10,000 each after 2026 Amputee World Cup win",
       "source": "MyJoyOnline",
@@ -590,16 +600,6 @@
       "importance": 4,
       "why": "South African hip-hop artist Maglera Doe Boy's short film breaks 100K views milestone",
       "detectedAt": "2026-11-06T06:32:52.696Z"
-    },
-    {
-      "title": "Kanye West’s First Yeezy Show in Four Years Marks a Major Comeback After His Adidas Fallout",
-      "source": "Atlanta Black Star",
-      "category": "entertainment",
-      "link": "https://atlantablackstar.com/2026/11/05/kanye-wests-first-yeezy-show-in-four-years-marks-a-major-comeback-after-his-adidas-fallout/",
-      "pubDate": "Thu, 05 Nov 2026 21:49:28 +0000",
-      "importance": 4,
-      "why": "Kanye West (African-diaspora creator) major comeback after Adidas fallout—fashion/business news",
-      "detectedAt": "2026-11-06T00:09:48.479Z"
     }
   ]
 }
