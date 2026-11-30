@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-11-29T17:44:47.168Z",
+  "updatedAt": "2026-11-30T21:20:03.923Z",
   "breaks": [
+    {
+      "title": "Asake leads as Apple Music reveals Nigeria’s most streamed songs of 2026",
+      "source": "NotJustOk",
+      "category": "music",
+      "link": "https://notjustok.com/news/asake-leads-as-apple-music-reveals-nigerias-most-streamed-songs-of-2026/",
+      "pubDate": "Mon, 30 Nov 2026 20:40:49 +0000",
+      "importance": 4,
+      "why": "Nigerian Afrobeats artist Asake's streaming dominance on major platform; major music milestone",
+      "detectedAt": "2026-11-30T21:20:03.923Z"
+    },
+    {
+      "title": "Christmas Is About to Get Brighter as Maltina Prepares to Light Up Four Cities for Nigerian Breweries’ 80th Anniversary",
+      "source": "BellaNaija",
+      "category": "culture",
+      "link": "https://www.bellanaija.com/2026/11/maltina-light-up-christmas/",
+      "pubDate": "Mon, 30 Nov 2026 18:26:57 +0000",
+      "importance": 4,
+      "why": "Nigerian breweries brand Maltina launches major 80th anniversary campaign across cities",
+      "detectedAt": "2026-11-30T21:20:03.923Z"
+    },
     {
       "title": "Abderrahmane Sissako on Immersive Film ‘Artou’ and Investing in the Next Generation of African Filmmakers",
       "source": "Variety",
@@ -580,26 +600,6 @@
       "importance": 5,
       "why": "Martell spirits brand launches Davido Afrobeats limited edition—drinks/spirits brand + major African artist",
       "detectedAt": "2026-11-06T14:58:36.004Z"
-    },
-    {
-      "title": "Usimamane Taps American R&B Star Jacquees For New Single “My Baby” Ahead Of ‘Tai Lung’",
-      "source": "SA Hip Hop Mag",
-      "category": "music",
-      "link": "https://sahiphopmag.co.za/2026/11/usimamane-taps-american-rb-star-jacquees-for-new-single-my-baby-ahead-of-tai-lung/",
-      "pubDate": "Fri, 06 Nov 2026 12:57:24 +0000",
-      "importance": 4,
-      "why": "South African artist Usimamane collaborates with US R&B star Jacquees—music/Afrobeats collab announcement",
-      "detectedAt": "2026-11-06T14:58:36.004Z"
-    },
-    {
-      "title": "Maglera Doe Boy’s ‘Mzansi’ Short Film Pulls 100K YouTube Views In First 24 Hours",
-      "source": "SA Hip Hop Mag",
-      "category": "music",
-      "link": "https://sahiphopmag.co.za/2026/11/maglera-doe-boys-mzansi-short-film-pulls-100k-youtube-views-in-first-24-hours/",
-      "pubDate": "Fri, 06 Nov 2026 05:39:17 +0000",
-      "importance": 4,
-      "why": "South African hip-hop artist Maglera Doe Boy's short film breaks 100K views milestone",
-      "detectedAt": "2026-11-06T06:32:52.696Z"
     }
   ]
 }
