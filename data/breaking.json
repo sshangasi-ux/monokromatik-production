@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-11-30T21:20:03.923Z",
+  "updatedAt": "2026-12-01T10:48:14.605Z",
   "breaks": [
+    {
+      "title": "Flash Ikumkani Celebrates Audiomack Chart-Topping Moment With “Next to You” Featuring Nomfundo Moh",
+      "source": "SA Hip Hop Mag",
+      "category": "music",
+      "link": "https://sahiphopmag.co.za/2026/12/flash-ikumkani-celebrates-audiomack-chart-topping-moment-with-next-to-you-featuring-nomfundo-moh/",
+      "pubDate": "Tue, 01 Dec 2026 10:41:48 +0000",
+      "importance": 4,
+      "why": "South African hip-hop artist Flash Ikumkani achieves chart milestone on Audiomack",
+      "detectedAt": "2026-12-01T10:48:14.605Z"
+    },
+    {
+      "title": "Buzzi Lee Reaches New Heights As SA’s Only Female Double Platinum Rapper",
+      "source": "SA Hip Hop Mag",
+      "category": "music",
+      "link": "https://sahiphopmag.co.za/2026/12/buzzi-lee-reaches-new-heights-as-sas-only-female-double-platinum-rapper/",
+      "pubDate": "Tue, 01 Dec 2026 09:53:25 +0000",
+      "importance": 4,
+      "why": "South African female rapper Buzzi Lee achieves double platinum certification",
+      "detectedAt": "2026-12-01T10:48:14.605Z"
+    },
     {
       "title": "Asake leads as Apple Music reveals Nigeria’s most streamed songs of 2026",
       "source": "NotJustOk",
@@ -580,26 +600,6 @@
       "importance": 4,
       "why": "Alternativa Film Festival expanding to Africa in 2027 with $120k prize fund — major film industry move for the continent",
       "detectedAt": "2026-11-07T18:43:47.748Z"
-    },
-    {
-      "title": "Japan Vs Nigeria Live Blogging – 2026 FIFA U-17 Women’s World Cup Final",
-      "source": "Complete Sports",
-      "category": "sports",
-      "link": "https://www.completesports.com/japan-vs-nigeria-live-blogging-2026-fifa-u-17-womens-world-cup-final/",
-      "pubDate": "Sat, 07 Nov 2026 17:30:56 +0000",
-      "importance": 4,
-      "why": "Nigeria in U-17 Women's World Cup final vs Japan — major African sports achievement",
-      "detectedAt": "2026-11-07T18:43:47.748Z"
-    },
-    {
-      "title": "Inside the Story of Martell’s Afrobeats Limited Edition XO with Davido and Prince Gyasi",
-      "source": "BellaNaija",
-      "category": "culture",
-      "link": "https://www.bellanaija.com/2026/11/martells-afrobeats-limited-edition-xo/",
-      "pubDate": "Fri, 06 Nov 2026 12:42:11 +0000",
-      "importance": 5,
-      "why": "Martell spirits brand launches Davido Afrobeats limited edition—drinks/spirits brand + major African artist",
-      "detectedAt": "2026-11-06T14:58:36.004Z"
     }
   ]
 }
