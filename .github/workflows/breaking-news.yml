@@ -63,6 +63,7 @@ jobs:
 
       - name: Watch for breaking news
         env:
+          IN_WINDOW: ${{ github.event.inputs.window }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MONO_MODEL_UTILITY: ${{ secrets.MONO_MODEL_UTILITY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
@@ -70,7 +71,7 @@ jobs:
           EIC_DIGEST_TO: ${{ vars.EIC_DIGEST_TO }}
           EIC_DIGEST_FROM: ${{ vars.EIC_DIGEST_FROM }}
           NODE_ENV: production
-        run: npm run breaking:watch -- --window=${{ github.event.inputs.window || '3' }}
+        run: npm run breaking:watch -- --window=${IN_WINDOW:-3}
 
       # The operator already got the instant email alert; this publishes the same
       # confirmed break(s) to The Wire as a one-click-merge PR. main is branch-

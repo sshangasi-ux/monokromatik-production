@@ -48,6 +48,7 @@ jobs:
 
       - name: Generate flagship feature(s) — depth tier, review-gated
         env:
+          IN_COUNT: ${{ github.event.inputs.count }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           EIC_DIGEST_TO: ${{ secrets.EIC_DIGEST_TO }}
@@ -56,7 +57,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           MONOKROMATIK_PUBLICATION_MODE: review_gated
           NODE_ENV: production
-        run: npm run agents -- --count=${{ github.event.inputs.count || '1' }} --depth=feature --stage
+        run: npm run agents -- --count=${IN_COUNT:-1} --depth=feature --stage
 
       - name: Stage flagship feature(s) as a Pull Request
         env:

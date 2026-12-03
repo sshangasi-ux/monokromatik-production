@@ -56,13 +56,16 @@ jobs:
 
       - name: Discover gap-filling leads (web-sourced, integrity-gated)
         env:
+          IN_CELLS: ${{ github.event.inputs.cells }}
+          IN_FRANCHISES: ${{ github.event.inputs.franchises }}
+          IN_SEARCHES: ${{ github.event.inputs.searches }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MONO_MODEL_FLAGSHIP: ${{ secrets.MONO_MODEL_FLAGSHIP }}
           NODE_ENV: production
         run: |
-          CELLS="${{ github.event.inputs.cells || '4' }}"
-          FRANCHISES="${{ github.event.inputs.franchises || '2' }}"
-          SEARCHES="${{ github.event.inputs.searches || '4' }}"
+          CELLS="${IN_CELLS:-4}"
+          FRANCHISES="${IN_FRANCHISES:-2}"
+          SEARCHES="${IN_SEARCHES:-4}"
           npm run coverage:discover -- --cells=$CELLS --franchises=$FRANCHISES --searches=$SEARCHES
 
       - name: Stage the commission brief as a Pull Request

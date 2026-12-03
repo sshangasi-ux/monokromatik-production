@@ -75,9 +75,11 @@ jobs:
 
       - name: Decide mode
         id: mode
+        env:
+          IN_PUBLISH: ${{ github.event.inputs.publish }}
         run: |
           PUBLISH=false
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.publish }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${IN_PUBLISH}" = "true" ]; then
             PUBLISH=true
           fi
           if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ vars.SYNDICATE_AUTOPOST }}" = "on" ]; then
@@ -101,6 +103,7 @@ jobs:
       - name: Run syndicator
         if: ${{ github.event.inputs.verify != 'true' }}
         env:
+          IN_SLUG: ${{ github.event.inputs.slug }}
           BLUESKY_IDENTIFIER: ${{ secrets.BLUESKY_IDENTIFIER }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
           BLUESKY_SERVICE: ${{ vars.BLUESKY_SERVICE }}
@@ -113,6 +116,6 @@ jobs:
         run: |
           FLAGS=""
           [ "${{ steps.mode.outputs.publish }}" != "true" ] && FLAGS="$FLAGS --dry"
-          SLUG="${{ github.event.inputs.slug }}"
+          SLUG="${IN_SLUG}"
           [ -n "$SLUG" ] && FLAGS="$FLAGS --slug=$SLUG"
           npm run syndicate -- $FLAGS
