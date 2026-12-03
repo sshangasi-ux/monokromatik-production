@@ -199,20 +199,45 @@ const mastodon: Channel = {
 };
 
 // ── Telegram ───────────────────────────────────────────────────────────────────
-// sendPhoto with the branded card URL (Telegram fetches it) + caption with the link.
+// Download the branded card ourselves and upload it (multipart), so Telegram never
+// has to fetch the URL. If the card can't be fetched after retries, fall back to a
+// plain text message with the link, so a flaky image never blocks the post.
 const telegram: Channel = {
   name: 'telegram',
   configured: () => !!(process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID),
   async post(c) {
     const token = process.env.TELEGRAM_BOT_TOKEN;
+    const chat = process.env.TELEGRAM_CHAT_ID;
     const link = retagSource(c.link, 'telegram');
     const caption = `${trim(c.title, 820)}\n\n${link}`;
+    const api = `https://api.telegram.org/bot${token}`;
     try {
-      const res = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ chat_id: process.env.TELEGRAM_CHAT_ID, photo: c.cardUrl, caption }),
-      });
+      let bytes: Buffer | null = null;
+      for (let attempt = 1; attempt <= 3 && !bytes; attempt++) {
+        try {
+          const img = await fetch(c.cardUrl, { signal: AbortSignal.timeout(20_000) });
+          if (img.ok) {
+            const buf = Buffer.from(await img.arrayBuffer());
+            if (buf.length > 0 && buf.length < 10_000_000) bytes = buf;
+          }
+        } catch { /* retry */ }
+        if (!bytes && attempt < 3) await new Promise((r) => setTimeout(r, 2000 * attempt));
+      }
+
+      let res: Response;
+      if (bytes) {
+        const form = new FormData();
+        form.append('chat_id', chat!);
+        form.append('caption', caption);
+        form.append('photo', new Blob([new Uint8Array(bytes)], { type: 'image/png' }), 'card.png');
+        res = await fetch(`${api}/sendPhoto`, { method: 'POST', body: form });
+      } else {
+        res = await fetch(`${api}/sendMessage`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ chat_id: chat, text: caption, disable_web_page_preview: false }),
+        });
+      }
       const out = await res.json() as { ok?: boolean; description?: string; result?: { message_id?: number } };
       if (!res.ok || !out.ok) return { ok: false, error: out.description || `HTTP ${res.status}` };
       return { ok: true, id: out.result?.message_id ? String(out.result.message_id) : 'ok' };
