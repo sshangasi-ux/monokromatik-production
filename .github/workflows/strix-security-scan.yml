@@ -47,9 +47,10 @@ jobs:
 
       - name: Run Strix (white-box source scan)
         env:
+          IN_SCAN_MODE: ${{ github.event.inputs.scan_mode }}
           STRIX_LLM: anthropic/claude-sonnet-4-6
           LLM_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: strix -n -t ./ --scan-mode "${{ github.event.inputs.scan_mode || 'quick' }}"
+        run: strix -n -t ./ --scan-mode "${IN_SCAN_MODE:-quick}"
 
       - name: Upload report
         if: always()

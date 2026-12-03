@@ -47,6 +47,7 @@ jobs:
 
       - name: Run agent pipeline (review-gated staging)
         env:
+          IN_COUNT: ${{ github.event.inputs.count }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           EIC_DIGEST_TO: ${{ secrets.EIC_DIGEST_TO }}
@@ -59,7 +60,7 @@ jobs:
           # --stage writes EIC-approved candidates to data/articles.json (with
           # credited media) but performs NO git operations; the next step opens
           # a PR for human review and one-click merge-to-publish.
-          npm run agents -- --count=${{ github.event.inputs.count || '3' }} --stage
+          npm run agents -- --count=${IN_COUNT:-3} --stage
 
       - name: Stage candidates as a Pull Request
         env:

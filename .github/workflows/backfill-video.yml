@@ -59,21 +59,28 @@ jobs:
 
       - name: Backfill
         env:
+          IN_DRY_RUN: ${{ github.event.inputs.dry_run }}
+          IN_FORCE: ${{ github.event.inputs.force }}
+          IN_LIMIT: ${{ github.event.inputs.limit }}
+          IN_SINCE: ${{ github.event.inputs.since }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           MONO_STOCK_VIDEO: ${{ secrets.MONO_STOCK_VIDEO }}
         run: |
           ARGS=""
-          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
-          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
-          if [ -n "${{ inputs.since }}" ]; then ARGS="$ARGS --since ${{ inputs.since }}"; fi
-          if [ -n "${{ inputs.limit }}" ]; then ARGS="$ARGS --limit ${{ inputs.limit }}"; fi
+          if [ "${IN_DRY_RUN}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ "${IN_FORCE}" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ -n "${IN_SINCE}" ]; then ARGS="$ARGS --since ${IN_SINCE}"; fi
+          if [ -n "${IN_LIMIT}" ]; then ARGS="$ARGS --limit ${IN_LIMIT}"; fi
           echo "Running: npm run backfill-video -- $ARGS"
           npm run backfill-video -- $ARGS
 
       - name: Open a review PR with the backfilled video
         if: ${{ inputs.dry_run != 'true' }}
         env:
+          IN_FORCE: ${{ github.event.inputs.force }}
+          IN_LIMIT: ${{ github.event.inputs.limit }}
+          IN_SINCE: ${{ github.event.inputs.since }}
           GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$(git status --porcelain data/articles.json)" ]; then
@@ -89,7 +96,7 @@ jobs:
           git commit -m "chore(media): backfill video onto existing articles"
           git push origin "$BRANCH"
 
-          BODY="One-shot video backfill — attached official/relevant video to existing articles in \`data/articles.json\` via the live chain (publisher embed → YouTube → Pexels). Review the data diff; **merging this PR is the publish step** (Vercel then redeploys). force: ${{ inputs.force }} · since: ${{ inputs.since || 'all' }} · limit: ${{ inputs.limit || 'all' }}."
+          BODY="One-shot video backfill — attached official/relevant video to existing articles in \`data/articles.json\` via the live chain (publisher embed → YouTube → Pexels). Review the data diff; **merging this PR is the publish step** (Vercel then redeploys). force: ${IN_FORCE} · since: ${IN_SINCE:-all} · limit: ${IN_LIMIT:-all}."
           PR_URL=$(gh pr create --base main --head "$BRANCH" --title "Video backfill — $(date -u +%Y-%m-%d)" --body "$BODY") || true
 
           if [ -n "$PR_URL" ]; then

@@ -55,10 +55,12 @@ jobs:
 
       - name: Draft + stage case studies
         env:
+          IN_COUNT: ${{ github.event.inputs.count }}
+          IN_DRY: ${{ github.event.inputs.dry }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          COUNT="${{ github.event.inputs.count || '3' }}"
-          if [ "${{ github.event.inputs.dry }}" = "true" ]; then
+          COUNT="${IN_COUNT:-3}"
+          if [ "${IN_DRY}" = "true" ]; then
             npm run casestudy:cycle -- --count="$COUNT" --dry
           else
             npm run casestudy:cycle -- --count="$COUNT"

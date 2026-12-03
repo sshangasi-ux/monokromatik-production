@@ -59,6 +59,9 @@ jobs:
 
       - name: Backfill credited media
         env:
+          IN_DRY_RUN: ${{ github.event.inputs.dry_run }}
+          IN_LIMIT: ${{ github.event.inputs.limit }}
+          IN_ONLY_MISSING: ${{ github.event.inputs.only_missing }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
@@ -67,15 +70,18 @@ jobs:
           NODE_ENV: production
         run: |
           ARGS=""
-          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
-          if [ "${{ inputs.only_missing }}" = "true" ]; then ARGS="$ARGS --only-missing"; fi
-          if [ -n "${{ inputs.limit }}" ]; then ARGS="$ARGS --limit ${{ inputs.limit }}"; fi
+          if [ "${IN_DRY_RUN}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ "${IN_ONLY_MISSING}" = "true" ]; then ARGS="$ARGS --only-missing"; fi
+          if [ -n "${IN_LIMIT}" ]; then ARGS="$ARGS --limit ${IN_LIMIT}"; fi
           echo "Running: npm run backfill:media -- $ARGS"
           npm run backfill:media -- $ARGS
 
       - name: Open a review PR with the updated media
         if: ${{ inputs.dry_run != true }}
         env:
+          IN_LIMIT: ${{ github.event.inputs.limit }}
+          IN_ONLY_MISSING: ${{ github.event.inputs.only_missing }}
+          IN_STOCK_VIDEO: ${{ github.event.inputs.stock_video }}
           GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$(git status --porcelain data/articles.json public/article-media)" ]; then
@@ -91,7 +97,7 @@ jobs:
           git commit -m "chore(media): backfill self-hosted credited media for existing articles"
           git push origin "$BRANCH"
 
-          BODY="One-shot media backfill — re-sourced credited media (reputable-first image + official/stock video) for the existing articles in \`data/articles.json\`, self-hosted under \`public/article-media\`. Review the data + asset diff; **merging this PR is the publish step** (Vercel then deploys). only-missing: ${{ inputs.only_missing }} · stock-video: ${{ inputs.stock_video }} · limit: ${{ inputs.limit || 'all' }}."
+          BODY="One-shot media backfill — re-sourced credited media (reputable-first image + official/stock video) for the existing articles in \`data/articles.json\`, self-hosted under \`public/article-media\`. Review the data + asset diff; **merging this PR is the publish step** (Vercel then deploys). only-missing: ${IN_ONLY_MISSING} · stock-video: ${IN_STOCK_VIDEO} · limit: ${IN_LIMIT:-all}."
           PR_URL=$(gh pr create --base main --head "$BRANCH" --title "Media backfill — $(date -u +%Y-%m-%d)" --body "$BODY") || true
 
           if [ -n "$PR_URL" ]; then
@@ -102,8 +108,13 @@ jobs:
 
       - name: Summary
         if: always()
+        env:
+          IN_DRY_RUN: ${{ github.event.inputs.dry_run }}
+          IN_LIMIT: ${{ github.event.inputs.limit }}
+          IN_ONLY_MISSING: ${{ github.event.inputs.only_missing }}
+          IN_STOCK_VIDEO: ${{ github.event.inputs.stock_video }}
         run: |
-          MODE="$([ "${{ inputs.dry_run }}" = "true" ] && echo 'dry run' || echo 'write')"
+          MODE="$([ "${IN_DRY_RUN}" = "true" ] && echo 'dry run' || echo 'write')"
           echo "### Media backfill ($MODE)" >> "$GITHUB_STEP_SUMMARY"
-          echo "Stock video: ${{ inputs.stock_video }} · only-missing: ${{ inputs.only_missing }} · limit: ${{ inputs.limit || 'all' }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Stock video: ${IN_STOCK_VIDEO} · only-missing: ${IN_ONLY_MISSING} · limit: ${IN_LIMIT:-all}" >> "$GITHUB_STEP_SUMMARY"
           echo "Time: $(date -u)" >> "$GITHUB_STEP_SUMMARY"

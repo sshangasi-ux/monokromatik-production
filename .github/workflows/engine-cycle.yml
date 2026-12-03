@@ -51,12 +51,14 @@ jobs:
 
       - name: Run the content engine cycle (web-sourced, integrity-gated)
         env:
+          IN_ONLY: ${{ github.event.inputs.only }}
+          IN_SEARCHES: ${{ github.event.inputs.searches }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MONO_MODEL_FLAGSHIP: ${{ secrets.MONO_MODEL_FLAGSHIP }}
           NODE_ENV: production
         run: |
-          ONLY="${{ github.event.inputs.only }}"
-          SEARCHES="${{ github.event.inputs.searches || '6' }}"
+          ONLY="${IN_ONLY}"
+          SEARCHES="${IN_SEARCHES:-6}"
           ARGS="-- --searches=$SEARCHES"
           if [ -n "$ONLY" ]; then ARGS="$ARGS --only=$ONLY"; fi
           npm run engine:cycle $ARGS

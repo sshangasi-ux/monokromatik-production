@@ -49,11 +49,12 @@ jobs:
 
       - name: Generate the monthly review
         env:
+          IN_MONTH: ${{ github.event.inputs.month }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
           GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
           GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
-        run: npm run review:monthly -- --month "${{ github.event.inputs.month }}"
+        run: npm run review:monthly -- --month "${IN_MONTH}"
 
       - name: Open a PR with the review
         env:

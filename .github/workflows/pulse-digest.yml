@@ -64,17 +64,20 @@ jobs:
 
       - name: Send Pulse
         env:
+          IN_DRAFT: ${{ github.event.inputs.draft }}
+          IN_DRY_RUN: ${{ github.event.inputs.dry_run }}
+          IN_SINCE_DAYS: ${{ github.event.inputs.since_days }}
           # Kit broadcast — same key used by the on-site signup form.
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
           KIT_FORM_ID: ${{ secrets.KIT_FORM_ID }}
           NODE_ENV: production
         run: |
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            npm run pulse -- --dry-run --since=${{ github.event.inputs.since_days || '7' }}
-          elif [ "${{ github.event.inputs.draft }}" = "true" ]; then
-            npm run pulse -- --draft --since=${{ github.event.inputs.since_days || '7' }}
+          if [ "${IN_DRY_RUN}" = "true" ]; then
+            npm run pulse -- --dry-run --since=${IN_SINCE_DAYS:-7}
+          elif [ "${IN_DRAFT}" = "true" ]; then
+            npm run pulse -- --draft --since=${IN_SINCE_DAYS:-7}
           else
-            npm run pulse -- --since=${{ github.event.inputs.since_days || '7' }}
+            npm run pulse -- --since=${IN_SINCE_DAYS:-7}
           fi
 
       - name: Upload preview as artifact
