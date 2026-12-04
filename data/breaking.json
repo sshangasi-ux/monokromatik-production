@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-04T07:51:01.664Z",
+  "updatedAt": "2026-12-04T16:56:22.490Z",
   "breaks": [
+    {
+      "title": "Sarz speaks on what to expect from his next project",
+      "source": "NotJustOk",
+      "category": "music",
+      "link": "https://notjustok.com/news/sarz-speaks-on-what-to-expect-from-his-next-project/",
+      "pubDate": "Fri, 04 Dec 2026 15:14:40 +0000",
+      "importance": 4,
+      "why": "Nigerian producer Sarz announcing new music project—Afrobeats breaking news",
+      "detectedAt": "2026-12-04T16:56:22.490Z"
+    },
     {
       "title": "Coach Kling Brings Three Generations Of SA Hip-Hop Together On New Single “ZAZAZELA”",
       "source": "SA Hip Hop Mag",
@@ -589,16 +599,6 @@
       "pubDate": "Sat, 07 Nov 2026 20:27:59 +0000",
       "importance": 5,
       "why": "Nigeria's Flamingos U-17 women's team wins first-ever FIFA World Cup title, beating Japan 2-1",
-      "detectedAt": "2026-11-07T22:41:52.927Z"
-    },
-    {
-      "title": "‘You Made History – Ajibade Hails Flamingos After World Title Triumph",
-      "source": "Complete Sports",
-      "category": "sports",
-      "link": "https://www.completesports.com/you-made-history-ajibade-hails-flamingos-after-world-title-triumph/",
-      "pubDate": "Sat, 07 Nov 2026 22:04:39 +0000",
-      "importance": 4,
-      "why": "Nigeria's Flamingos U-17 women's football team wins first-ever World Cup title",
       "detectedAt": "2026-11-07T22:41:52.927Z"
     }
   ]
