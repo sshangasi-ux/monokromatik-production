@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-02T08:54:57.890Z",
+  "updatedAt": "2026-12-04T07:51:01.664Z",
   "breaks": [
+    {
+      "title": "Coach Kling Brings Three Generations Of SA Hip-Hop Together On New Single “ZAZAZELA”",
+      "source": "SA Hip Hop Mag",
+      "category": "music",
+      "link": "https://sahiphopmag.co.za/2026/12/coach-kling-brings-three-generations-of-sa-hip-hop-together-on-new-single-zazazela/",
+      "pubDate": "Fri, 04 Dec 2026 07:48:18 +0000",
+      "importance": 4,
+      "why": "SA hip-hop collaboration uniting three generations of South African rap artists",
+      "detectedAt": "2026-12-04T07:51:01.664Z"
+    },
+    {
+      "title": "UFC: Adesanya Unfazed As Kopylov Replaces Magomedov In Riyadh",
+      "source": "Complete Sports",
+      "category": "sports",
+      "link": "https://www.completesports.com/ufc-adesanya-unfazed-as-kopylov-replaces-magomedov-in-riyadh/",
+      "pubDate": "Fri, 04 Dec 2026 05:24:21 +0000",
+      "importance": 4,
+      "why": "Nigerian UFC champion Adesanya competing in major international bout",
+      "detectedAt": "2026-12-04T07:51:01.664Z"
+    },
     {
       "title": "ROX’s 15,000km African Grand Tour Arrives in Nigeria, with Etihad Airways as Strategic Partner",
       "source": "BellaNaija",
@@ -579,26 +599,6 @@
       "pubDate": "Sat, 07 Nov 2026 22:04:39 +0000",
       "importance": 4,
       "why": "Nigeria's Flamingos U-17 women's football team wins first-ever World Cup title",
-      "detectedAt": "2026-11-07T22:41:52.927Z"
-    },
-    {
-      "title": "FIFA U-17 WWC: Umejiaku Awarded Player Of The Match In Flamingos’ Victory Over Japan",
-      "source": "Complete Sports",
-      "category": "sports",
-      "link": "https://www.completesports.com/fifa-u-17-wwc-umejiaku-awarded-player-of-the-match-in-flamingos-victory-over-japan/",
-      "pubDate": "Sat, 07 Nov 2026 21:33:24 +0000",
-      "importance": 4,
-      "why": "Nigeria's Flamingos player Umejiaku wins Player of the Match in FIFA U-17 World Cup victory",
-      "detectedAt": "2026-11-07T22:41:52.927Z"
-    },
-    {
-      "title": "FIFA U-17 WWC: ‘It’s A Dream Come True’ –Flamingos Coach Celebrates Nigeria’s Triumph Over Japan",
-      "source": "Complete Sports",
-      "category": "sports",
-      "link": "https://www.completesports.com/fifa-u-17-wwc-its-a-dream-come-true-flamingos-coach-celebrates-nigerias-triumph-over-japan/",
-      "pubDate": "Sat, 07 Nov 2026 21:24:48 +0000",
-      "importance": 4,
-      "why": "Nigeria's Flamingos win FIFA U-17 World Cup title; coach celebrates historic triumph",
       "detectedAt": "2026-11-07T22:41:52.927Z"
     }
   ]
