@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T15:06:26.303Z",
+  "updatedAt": "2026-12-08T16:36:26.664Z",
   "breaks": [
+    {
+      "title": "Guinness Ghana DJ Awards 2026: See the complete winners list",
+      "source": "MyJoyOnline",
+      "category": "entertainment",
+      "link": "https://www.myjoyonline.com/guinness-ghana-dj-awards-2026-see-the-complete-winners-list/",
+      "pubDate": "Tue, 08 Dec 2026 15:06:15 +0000",
+      "importance": 4,
+      "why": "Guinness Ghana DJ Awards 2026 results; major brand/music culture event in Africa",
+      "detectedAt": "2026-12-08T16:36:26.664Z"
+    },
+    {
+      "title": "Ghana Jamaica Homecoming Festival earmarked for 2027 return following landmark Accra debut",
+      "source": "MyJoyOnline",
+      "category": "entertainment",
+      "link": "https://www.myjoyonline.com/ghana-jamaica-homecoming-festival-earmarked-for-2027-return-following-landmark-accra-debut/",
+      "pubDate": "Tue, 08 Dec 2026 13:42:26 +0000",
+      "importance": 4,
+      "why": "Ghana Jamaica Homecoming Festival 2027 announcement; major diaspora cultural initiative with African market",
+      "detectedAt": "2026-12-08T16:36:26.664Z"
+    },
     {
       "title": "Gina Prince-Bythewood’s ‘Children of Blood and Bone’ to Make World Premiere in Lagos, Nigeria (EXCLUSIVE)",
       "source": "Variety",
@@ -580,26 +600,6 @@
       "importance": 4,
       "why": "2026 CAF Awards date/venue confirmation—major African sports institution news",
       "detectedAt": "2026-11-10T17:45:26.166Z"
-    },
-    {
-      "title": "Olamide assembles the YBNL avengers for December 2026 concert",
-      "source": "NotJustOk",
-      "category": "music",
-      "link": "https://notjustok.com/news/olamide-assembles-the-ybnl-avengers-for-december-2026-concert/",
-      "pubDate": "Tue, 10 Nov 2026 16:32:28 +0000",
-      "importance": 4,
-      "why": "Nigerian artist Olamide announces December 2026 YBNL concert—major Afrobeats music news",
-      "detectedAt": "2026-11-10T17:45:26.166Z"
-    },
-    {
-      "title": "Dakar 2026 Youth Olympic Games: Team Nigeria Clinch Three Gold Medals",
-      "source": "Complete Sports",
-      "category": "sports",
-      "link": "https://www.completesports.com/dakar-2026-youth-olympic-games-team-nigeria-clinch-three-gold-medals/",
-      "pubDate": "Tue, 10 Nov 2026 07:42:52 +0000",
-      "importance": 4,
-      "why": "Team Nigeria clinches three gold medals at Dakar 2026 Youth Olympic Games — major African sports achievement",
-      "detectedAt": "2026-11-10T09:42:12.999Z"
     }
   ]
 }
