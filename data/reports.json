@@ -10246,6 +10246,10 @@
       {
         "value": "100% Warner",
         "label": "Africori — one of the largest independent African song catalogues, 7,000-plus artists — is now wholly owned by Warner Music Group (full acquisition completed Feb 2025). Universal took a majority of Mavin (announced Feb 2024) (Music Business Worldwide)"
+      },
+      {
+        "value": "~84% vs ~34%",
+        "label": "What the eight leading entities score on African authorship versus African ownership — a ~50-point gap. At today's ~38% capture score, only about $7.6m of the ~$20m of new Sub-Saharan revenue in 2024 stays on the continent (illustrative; MonoKromatik model on IFPI figures)"
       }
     ],
     "exhibit": {
@@ -10315,6 +10319,24 @@
         ]
       },
       {
+        "heading": "THE CULTURE READ — WHAT AFROBEATS IS WORTH, AND TO WHOM",
+        "paragraphs": [
+          "Strip the spreadsheet away and the table is a statement about who gets to monetise a sound. Afrobeats and amapiano are not commodities that happened to be mined in Lagos and Johannesburg; they are the product of scenes — studios, producers, A&R instincts, a live circuit — that artists and founders built over a decade without institutional help. That is what authorship means here, and it is why the authorship column is a wall of fours. The culture is not borrowed. It is the most original thing the continent currently exports.",
+          "Ownership is the other half of the sentence. A sound becomes an asset only when someone holds the paper on it: the masters, the publishing, the catalogue, the artist's next record. When Universal takes a majority of Mavin — the house behind Rema and Ayra Starr — or Warner takes all of Africori, the music does not change; the party that compounds the value does. 'Jerusalema' scaling through Warner's global network is the proof of why the founders sold, and also the proof of what the continent gave up: the upside of its own cultural moment, priced at the moment of maximum leverage and handed to the majors.",
+          "This is the read the culture press misses and the finance press cannot make. The culture press celebrates the Grammy category and the stadium tour — authorship, visible and applauded. The finance press reports the deal — ownership, a headline and an undisclosed price. Almost nobody connects the two, because that takes operator fluency in how a catalogue is built and a ledger's discipline about who is holding it. Closing that gap is what an ownership league table is for: it treats culture as an ownable asset and asks, plainly, who owns it."
+        ]
+      },
+      {
+        "heading": "THE VALUE AT STAKE — QUANTIFIED",
+        "paragraphs": [
+          "A classification tells you who owns what; it does not tell you how much is at stake. Most deal values in African music are undisclosed — Africori's price, the Mavin stake, Chocolate City's Warner support — and this table refuses to estimate them. So the model below is built only from numbers that are either reported or already in the table: it quantifies the gap between authorship and ownership, then sizes the prize with sourced market figures and a clearly stated assumption.",
+          "Step one is the gap. Take the table's own 0–4 scores for the eight entities. Authorship sums to 27 of a possible 32 — about 84%. African ownership sums to 11 of 32 — about 34%. African value capture sums to 12 of 32 — about 38%. The continent authors roughly five-sixths of what the table measures and owns roughly a third of it: an authorship-to-ownership gap of about 50 points. By layer it is sharper still. The two founder-held independents average a full 4 out of 4 on ownership; the two acquired catalogues (Mavin, Africori) average 0.5; the majors' own African subsidiaries score 0; the streaming platforms average 1. The deeper the business sits in the distribution and rights chain, the less of it is African-owned.",
+          "Step two is the pie. Sub-Saharan recorded-music revenue reached about $110m in 2024 on growth of 22.6% (IFPI), which implies a 2023 base of roughly $90m and about $20m of new revenue in a single year. South Africa is around three-quarters of the total, so the growth is concentrated where the ownership question is also most contested. Spotify's payouts to artists in the two largest markets — about $37.5m in Nigeria and $21m in South Africa — are a separate measure and are not added to the IFPI figure, but they point the same way: absolute earnings are rising fast.",
+          "Step three is the sensitivity, and it is illustrative, not a measurement. If the table's value-capture score (38%) were a rough proxy for the share of each new dollar that stays on the continent, about $7.6m of 2024's ~$20m increment would be kept and about $12.7m would leak offshore. If capture matched authorship (84%), about $17m would be kept — an annual difference of roughly $9.5m at today's scale. That is the order of magnitude of the prize, and it is a floor on the argument rather than a ceiling, because the market is compounding at five times the global rate while the ownership share is falling. Treating a score as a revenue share is a simplification: the real split varies by contract, and no label discloses it.",
+          "Two caveats keep the number honest. First, the IFPI series measures recorded-music revenue, not catalogue enterprise value; the equity value that changes hands in a Mavin or Africori deal is far larger than a year's revenue and is not disclosed, so the true value at stake is larger than anything shown here. Second, value owned offshore is not value lost — royalties, advances, salaries and founder exits still return to the continent, which is the Bear Case's strongest point. The model does not dispute that. It shows that, at the margin, the continent is keeping about a third of what it authors, and that the margin is where the growth is."
+        ]
+      },
+      {
         "heading": "THE AOC READ — SO WHAT, BY WHO'S READING",
         "paragraphs": [
           "For research houses and agencies: this is the ownership-and-domicile layer no chart database compiles for African music — labels, catalogues and platforms, reconciled and classified across three axes. It is licensable as a cut and it is the template for the same read across film, gaming and publishing. For investors: the table maps where control actually sits and how thin the genuinely African-owned field is — the Retained and Contested rows are the shortlist for anyone whose thesis is African ownership rather than pure exposure to the growth.",
@@ -10327,7 +10349,8 @@
         "paragraphs": [
           "The eight entities were selected to span the three layers of the recorded-music business — labels and catalogues, the majors' African subsidiaries, and streaming platforms — and ranked by market weight within each. The three-axis classification (authorship, ownership, value capture) is applied independently and scored 0–4, with the Retained/Exported/Hollowed/Contested verdict following from the profile. All classifications are MonoKromatik's own analysis.",
           "Sourcing and grading follow the house standard, with named outlets throughout: Music Business Worldwide, Billboard, IFPI, Spotify Loud & Clear, Music In Africa, and company releases. Deal facts are graded precisely: Universal's Mavin majority is marked announced (February 2024), not completed, because a close was not independently confirmed; Warner's Africori acquisition is marked completed (February 2025); and every private deal value — Africori, Chocolate City's Warner support, the Mavin stake — is marked undisclosed rather than estimated. Reported valuation figures (a reported Mavin sale range) are labelled reported and not stated as fact.",
-          "One correction is made explicitly: Boomplay is owned via Transsnet, a joint venture of Transsion and NetEase — not, as is sometimes stated, Tencent. Naming the right parent is the difference between a data cut and a rumour. Exact ownership splits that were not disclosed (for example Universal's precise percentage of Mavin) are described as majority/minority, never invented as a number."
+          "One correction is made explicitly: Boomplay is owned via Transsnet, a joint venture of Transsion and NetEase — not, as is sometimes stated, Tencent. Naming the right parent is the difference between a data cut and a rumour. Exact ownership splits that were not disclosed (for example Universal's precise percentage of Mavin) are described as majority/minority, never invented as a number.",
+          "The value-at-stake section is a bottom-up model built only from the table's own scores and reported market figures; no private deal value is estimated. Its dollar split is an illustrative sensitivity and is labelled as such wherever it appears."
         ]
       },
       {
@@ -10342,6 +10365,7 @@
           "6 — Mdundo: founded 2013 Nairobi by Martin Nielsen and Francis Amisi; listed on Nasdaq First North (Copenhagen), IPO Sept 2020; ~41.5m MAUs: Music Business Worldwide; Music In Africa; Nasdaq. Verified.",
           "7 — Def Jam Africa (May 2020), Universal Music Nigeria (~2019), Sony Music West Africa recorded & publishing (Lagos, publishing 2022): wholly-owned major subsidiaries: Billboard; Variety; Music In Africa; Vanguard. Verified.",
           "8 — Market data: SSA recorded revenue +22.6% in 2024, ~$110m, SA ~75%; global +4.8% to $29.6bn: IFPI Global Music Report 2025 (via Music In Africa, MBW). Spotify royalties: Nigeria ₦58bn/~$37.5m (>2x 2023), SA ~R400m/~$21m (+54%): Spotify Loud & Clear 2024. Verified/reported.",
+          "10 — Value-at-stake model: mean authorship, ownership and value-capture scores are summed from the league-table scores (27/32, 11/32, 12/32). 2024 increment derived from IFPI: ~$110m at +22.6% implies ~$89.7m in 2023 and ~$20.3m of growth. The kept/leaked split applies the capture score as a proxy share and is illustrative, not a measured figure. Deal values remain undisclosed and are not estimated. MonoKromatik analysis on IFPI Global Music Report 2025 figures.",
           "9 — The rankings, the three-axis scoring and all Retained/Exported/Hollowed/Contested classifications are MonoKromatik's own analysis."
         ]
       }
@@ -10649,6 +10673,79 @@
         "valueLabel": "+22.6%",
         "sublabel": "Sub-Saharan recorded-music growth in 2024 — the honest complication to the ownership story. A smaller ownership slice of a market growing this fast can still mean record earnings for African artists and founders (IFPI 2025).",
         "note": "Growth and ownership are different questions. This exhibit is the Bear Case in a number: the pie is growing even as the ownership share falls. Source: IFPI."
+      },
+      {
+        "type": "bar",
+        "after": 8,
+        "title": "The authorship–ownership gap, quantified",
+        "unit": "% of maximum score, mean of eight entities",
+        "note": "Summed 0–4 scores across the eight entities in the league table, as a share of the 32-point maximum: authorship 27/32 (~84%), African ownership 11/32 (~34%), African value capture 12/32 (~38%). A gap of about 50 points between what the continent authors and what it owns. Source: MonoKromatik league-table scores; classifications are MonoKromatik's analysis, deal facts per the endnotes.",
+        "data": [
+          {
+            "label": "African-authored",
+            "value": 84,
+            "display": "~84%"
+          },
+          {
+            "label": "African value capture",
+            "value": 38,
+            "display": "~38%"
+          },
+          {
+            "label": "African-owned",
+            "value": 34,
+            "display": "~34%"
+          }
+        ]
+      },
+      {
+        "type": "bar",
+        "after": 8,
+        "title": "Ownership falls as you move down the rights chain",
+        "unit": "African-ownership score, % of maximum, by layer",
+        "note": "Mean African-ownership score (0–4, shown as % of 4) by layer: founder-held independents (Chocolate City, emPawa) 100%; acquired catalogues (Mavin, Africori) 12.5%; streaming platforms (Boomplay, Mdundo) 25%; majors' African subsidiaries (Def Jam Africa/UMG Nigeria, Sony West Africa) 0%. Source: MonoKromatik league-table scores; ownership per the endnotes.",
+        "data": [
+          {
+            "label": "Founder-held independents",
+            "value": 100,
+            "display": "100%"
+          },
+          {
+            "label": "Streaming platforms",
+            "value": 25,
+            "display": "25%"
+          },
+          {
+            "label": "Acquired catalogues",
+            "value": 12.5,
+            "display": "12.5%"
+          },
+          {
+            "label": "Majors' African subsidiaries",
+            "value": 0,
+            "display": "0%"
+          }
+        ]
+      },
+      {
+        "type": "stack",
+        "after": 8,
+        "title": "Where 2024's new revenue lands — illustrative split of ~$20m",
+        "note": "Illustrative sensitivity, not a measurement: Sub-Saharan recorded-music revenue grew about $20m in 2024 (~$110m at +22.6%, per IFPI Global Music Report 2025). Splitting it at the table's value-capture score (~38%) gives ~$7.6m kept and ~$12.7m leaking; at authorship parity (~84%) ~$17m would be kept. Assumes score ≈ share, which is a simplification. Source: MonoKromatik model on IFPI figures.",
+        "data": [
+          {
+            "label": "Leaks offshore (at today's capture score)",
+            "value": 12.7,
+            "display": "~$12.7m",
+            "tag": "exported"
+          },
+          {
+            "label": "Kept on the continent (at today's capture score)",
+            "value": 7.6,
+            "display": "~$7.6m",
+            "tag": "retained"
+          }
+        ]
       }
     ],
     "counterCase": {
