@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-12T07:39:25.401Z",
+  "updatedAt": "2026-12-12T23:59:49.335Z",
   "breaks": [
+    {
+      "title": "First Thoughts on Asake’s “In God We Trust” Documentary",
+      "source": "BellaNaija",
+      "category": "culture",
+      "link": "https://www.bellanaija.com/2026/12/first-thoughts-on-asakes-in-god-we-trust-documentary/",
+      "pubDate": "Sat, 12 Dec 2026 23:09:04 +0000",
+      "importance": 4,
+      "why": "Asake (Nigerian Afrobeats star) documentary – music beat, diaspora artist.",
+      "detectedAt": "2026-12-12T23:59:49.335Z"
+    },
     {
       "title": "Anthony Joshua beats Fury on points, but long-awaited clash fails to spark",
       "source": "MyJoyOnline",
@@ -590,16 +600,6 @@
       "importance": 4,
       "why": "Rema (Nigerian Afrobeats) releases new EP 'E-Mortal Boy' featuring Wizkid",
       "detectedAt": "2026-11-11T21:22:15.631Z"
-    },
-    {
-      "title": "AFCON 2027Q: Full House In Uyo As Super Eagles Intensify Preparations For Tanzania Clash",
-      "source": "Complete Sports",
-      "category": "sports",
-      "link": "https://www.completesports.com/afcon-2027q-full-house-in-uyo-as-super-eagles-intensify-preparations-for-tanzania-clash/",
-      "pubDate": "Wed, 11 Nov 2026 12:55:58 +0000",
-      "importance": 4,
-      "why": "Nigeria Super Eagles AFCON 2027 qualifier preparations—African national team sport",
-      "detectedAt": "2026-11-11T14:10:26.895Z"
     }
   ]
 }
