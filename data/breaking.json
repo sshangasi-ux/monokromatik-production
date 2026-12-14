@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-12T23:59:49.335Z",
+  "updatedAt": "2026-12-14T22:24:39.020Z",
   "breaks": [
+    {
+      "title": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
+      "source": "Variety",
+      "category": "entertainment",
+      "link": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
+      "pubDate": "Mon, 14 Dec 2026 21:30:00 +0000",
+      "importance": 4,
+      "why": "Idris Elba film release (African diaspora actor) on major platform",
+      "detectedAt": "2026-12-14T22:24:39.020Z"
+    },
     {
       "title": "First Thoughts on Asake’s “In God We Trust” Documentary",
       "source": "BellaNaija",
@@ -589,16 +599,6 @@
       "pubDate": "Wed, 11 Nov 2026 20:37:45 +0000",
       "importance": 4,
       "why": "Rema (Nigerian Afrobeats star) announces new EP 'E-Mortal Boy' next week",
-      "detectedAt": "2026-11-11T21:22:15.631Z"
-    },
-    {
-      "title": "Rema ups the ante with new EP ‘E-Mortal Boy (EMB)’ featuring Wizkid",
-      "source": "NotJustOk",
-      "category": "music",
-      "link": "https://notjustok.com/news/rema-new-ep-e-mortal-boy-emb-featuring-wizkid/",
-      "pubDate": "Wed, 11 Nov 2026 19:17:27 +0000",
-      "importance": 4,
-      "why": "Rema (Nigerian Afrobeats) releases new EP 'E-Mortal Boy' featuring Wizkid",
       "detectedAt": "2026-11-11T21:22:15.631Z"
     }
   ]
