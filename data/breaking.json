@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-15T16:43:22.677Z",
+  "updatedAt": "2026-12-16T18:54:21.943Z",
   "breaks": [
+    {
+      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "source": "BBC Sport Africa",
+      "category": "sports",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 17:57:44 GMT",
+      "importance": 4,
+      "why": "Senegal AFCON final walkoff controversy involving African national team and player safety",
+      "detectedAt": "2026-12-16T18:54:21.943Z"
+    },
     {
       "title": "Tinubu Celebrates Historic MMA Title Sweep In Rwanda",
       "source": "Complete Sports",
@@ -589,16 +599,6 @@
       "pubDate": "Thu, 12 Nov 2026 18:48:24 +0000",
       "importance": 4,
       "why": "Pan-African fintech launch by African institution targeting informal sector",
-      "detectedAt": "2026-11-12T18:52:46.745Z"
-    },
-    {
-      "title": "Children of Blood and Bone Trailer Features a First Listen to Tems’ “African Love Song” | Watch",
-      "source": "BellaNaija",
-      "category": "culture",
-      "link": "https://www.bellanaija.com/2026/11/children-of-blood-and-bone-trailer-tems-african-love-song/",
-      "pubDate": "Thu, 12 Nov 2026 17:48:28 +0000",
-      "importance": 4,
-      "why": "Major film adaptation featuring Nigerian diaspora artist Tems' music",
       "detectedAt": "2026-11-12T18:52:46.745Z"
     }
   ]
